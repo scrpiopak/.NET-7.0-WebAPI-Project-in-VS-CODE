@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "XNbmSwwXf7+jt4vqCCn26kzKblMTMGXV/W+y1/nuz80=",
+  "Source": "EnterpriseERP.API",
+  "BasePath": "_content/EnterpriseERP.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
